@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "crystal_anchor_optimizer",
+  "version": "1.0.0",
+  "name": "Crystal + Anchor Optimizer",
+  "description": "Removes end crystals and respawn anchors on your screen without waiting for your ping.",
+  "environment": "client",
+  "mixins": ["optimizer.mixins.json"],
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.18.1",
+    "java": ">=21"
+  }
+}

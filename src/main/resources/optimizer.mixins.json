@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.optimizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["InteractionManagerMixin", "NetworkHandlerMixin", "ClientTickMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
